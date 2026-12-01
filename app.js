@@ -10,7 +10,7 @@ function handler(req, res) {
   }
   if (req.url === '/') {
     res.writeHead(200, { 'Content-Type': 'text/html' });
-    return res.end(`<h1>Hello from my devOps!</h1><p>Version: ${VERSION}</p>`);
+    return res.end(`<h1>Hello from my DevOps pipeline! - by Arun</h1><p>Version: ${VERSION}</p>`);
   }
   res.writeHead(404, { 'Content-Type': 'text/plain' });
   res.end('Not found');
